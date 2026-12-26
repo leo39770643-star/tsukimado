@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><title>棲月窗</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="澪住在你的電腦裡 她過自己的日子 也走到桌面上陪你 Windows 10／11 一次付清 NT$290">
+<meta property="og:title" content="棲月窗"><meta property="og:description" content="澪住在你的電腦裡 過她自己的日子 也陪你過你的"><meta property="og:image" content="https://leo39770643-star.github.io/tsukimado/media/share.jpg"><meta name="theme-color" content="#cdd3f7">
+<link rel="icon" href="media/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;700;900&display=swap"><link rel="stylesheet" href="style.css"></head><body>
+<div id="sky" aria-hidden="true"><i class="stars"></i></div><canvas id="air" aria-hidden="true"></canvas>
+<main>
+
+<section id="hero"><div class="stage">
+  <i class="moon"></i>
+  <h1><span>棲</span><span>月</span><span>窗</span></h1>
+  <div class="swing"><i class="rope l"></i><i class="rope r"></i><img class="board" src="media/board.webp" alt=""><img class="her" src="media/swing.webp" alt="澪坐在鞦韆上托著腮看你" width="565" height="1060"></div>
+  <div class="open"><p class="big">有一個女孩 <span>住在你的電腦裡</span></p><p>她叫澪 <span>有自己的家</span> <span>也有自己的一天</span></p>
+  <div class="row"><a class="btn" data-buy><i class="charm"></i>請她住進來</a><button class="btn soft" data-play="trailer"><i class="tri"></i>看預告片</button></div></div>
+  <p class="down">往下滑 去她家</p>
+</div></section>
+
+<section id="door" class="scene" style="--len:300"><div class="stage">
+  <div class="room"><img src="media/morning.webp" alt="早上 澪坐在床邊畫畫"><img src="media/day.webp" alt="下午 澪站在打開的門口"></div>
+  <i class="frame"><b></b></i>
+  <p class="peek">她家的窗 開著</p>
+  <div class="when"><b id="clock">08:30</b><div class="ln"><p>早上 <span>她在床邊畫畫</span></p><p>下午 <span>她準備出門</span> <span>去找你</span></p></div><button class="btn soft" data-play="demo"><i class="tri"></i>看她過一天</button></div>
+</div></section>
+
+<section id="out" class="scene" style="--len:460"><div class="stage">
+  <div class="win"><img src="media/day.webp" alt="她家的視窗"><img src="media/day_empty.webp" alt=""><i class="tab"></i></div>
+  <canvas id="walk" width="320" height="528" aria-hidden="true"></canvas>
+  <button class="btn call" id="call"><i class="charm"></i>陪陪我</button>
+  <canvas id="gaze" width="460" height="550" role="img" aria-label="澪站在螢幕角落 眼睛跟著你的游標"></canvas>
+  <div class="talk"><h2>按一下「陪陪我」 <span>她就走出來</span></h2>
+  <p class="bub" data-in=".62"><b>她看得到你的游標</b><span>動一動 看她的眼睛</span></p><p class="bub" data-in=".74"><b>你忙的時候 她很安靜</b><span>在桌面陪你時 影片、Zoom 或 Meet<br>開在最前面 環境音會停</span></p><p class="bub" data-in=".86"><b>你說過的事 她會記得</b><span>喜歡喝什麼 最近在忙什麼</span></p></div>
+</div></section>
+
+<section id="focus" class="scene" style="--len:320"><div class="stage">
+  <svg id="phase" viewBox="-110 -110 220 220" aria-hidden="true"><circle r="100" class="dark"/><path id="lit"/></svg>
+  <div class="count"><b id="min">0</b><span>分鐘</span></div>
+  <div class="sit"><img class="chair" src="media/chair.webp" alt="" loading="lazy"><img class="her" src="media/sketch.webp" alt="澪在旁邊畫畫" width="516" height="1060" loading="lazy"></div>
+  <div class="cap"><h2>陪你專心 <span>到月亮變圓</span></h2><p>選 25、50 或 90 分鐘 <span>她在旁邊做自己的事</span></p>
+  <div class="snd" role="group" aria-label="看看環境音的樣子"><button data-fx="rain" aria-pressed="false"><svg viewBox="0 0 48 48"><path d="M24 7c7 9 12 15 12 22a12 12 0 0 1-24 0C12 22 17 16 24 7Z"/><path class="hi" d="M18 30a6 6 0 0 0 5 6"/></svg>雨聲</button><button data-fx="wind" aria-pressed="false"><svg viewBox="0 0 48 48"><path class="ln" d="M6 19h23a6 6 0 1 0-6-6M6 27h31a6 6 0 1 1-6 6M6 35h13"/></svg>微風</button><button data-fx="sea" aria-pressed="false"><svg viewBox="0 0 48 48"><path class="ln" d="M5 19q5-6 10 0t10 0 10 0 9-1M5 28q5-6 10 0t10 0 10 0 9-1M5 37q5-6 10 0t10 0 10 0 9-1"/></svg>海浪</button><button data-fx="bug" aria-pressed="false"><svg viewBox="0 0 48 48"><path d="M24 14c7 0 10 6 10 13s-4 13-10 13-10-6-10-13 3-13 10-13Z"/><path class="ln" d="M20 14q-3-7-9-7M28 14q3-7 9-7"/><path class="hi" d="M24 18v20"/></svg>蟲鳴</button><button data-fx="fire" aria-pressed="false"><svg viewBox="0 0 48 48"><path d="M25 5c2 8 12 12 12 24a13 13 0 0 1-26 0c0-6 4-9 6-14 3 2 4 4 4 7 4-4 5-10 4-17Z"/><path class="hi" d="M24 29c3 3 4 5 4 8a4 4 0 0 1-8 0c0-3 2-5 4-8Z"/></svg>爐火</button></div></div>
+</div></section>
+
+<section id="wear"><div class="stage">
+  <div class="fit" id="fit" data-on="0"><img src="media/day_fit.webp" alt="澪穿外出服" width="535" height="1180" loading="lazy"><img src="media/home_fit.webp" alt="澪穿居家洋裝" width="535" height="1180" loading="lazy"></div>
+  <div class="cap"><h2>今天穿什麼 <span>你來挑</span></h2><p>沒有挑的時候 <span>晚上她在家 會自己換上居家洋裝</span></p>
+  <div class="pick" role="group" aria-label="換衣服"><button aria-pressed="true"><i style="--a:#3a3a63;--b:#e9a9bb"></i>外出服</button><button aria-pressed="false"><i style="--a:#fff1e4;--b:#d793a4"></i>居家洋裝</button></div><p class="tiny">還有髮飾、耳環和鞋子可以搭</p></div>
+</div></section>
+
+<section id="diary" class="scene" style="--len:360"><div class="stage">
+  <div class="cap"><h2>你們的每一天 <span>她都寫下來</span></h2><p>照那天真的發生過的事寫 <span>越熟 越會跟你說她自己的故事</span></p></div>
+  <div class="paper"><div class="pola"><img src="media/paint_moon.webp" alt="她畫的月亮掛毯"><span>月亮掛毯</span></div><h3>十二月二十三日</h3><ol id="lines"><li>今天的茶泡得剛剛好</li><li>「月亮掛毯」終於畫完了</li><li>咖啡煮太多了 小助手說它可以負責聞</li><li>你今天專心了 1 小時 15 分</li><li>我在旁邊看著月亮變圓 沒有出聲</li><li>「你最喜歡喝什麼？」我問</li><li>「奶茶」你說</li><li>這種對話 我想一直收著</li></ol></div>
+  <img class="nap" src="media/star_calm.webp" alt="" loading="lazy">
+</div></section>
+
+<section id="log"><div class="cap"><h2>六扇亮著的窗 <span>她是這樣來的</span></h2><p>從想法、草稿到她會動 <span>也有出錯的時候</span></p></div>
+<div class="street" id="street" tabindex="0" role="group" aria-label="創造日誌 可以左右滑"></div></section>
+
+<section id="ask"><div class="cap"><h2>你可能想問</h2></div><div class="chat" id="chat"></div></section>
+
+<section id="before"><div class="card"><h2><span>請她住進來之前</span> <span>想先跟你說</span></h2>
+  <ol>
+    <li><b>你買到的 是現在的她</b><p>版本 1.0.0，這一頁介紹的功能，現在都在裡面。</p></li>
+    <li><b>這是一個小小的獨立創作</b><p>買下她，也是在支持我們繼續做下去。</p></li>
+    <li><b>遇到問題 我們會修</b><p>1.0.0 的功能用起來不正常，到 IG @uk_masa.zlong 私訊，修好的版本不另外收費。</p></li>
+    <li><b>以後的新內容 不能保證</b><p>大家喜歡，就有機會繼續長大；也有可能，這就是最後一版。所以，請因為喜歡現在的她，再帶她回家。</p></li>
+  </ol>
+</div></section>
+
+<section id="end" class="scene" style="--len:260"><div class="stage">
+  <div class="room"><img src="media/late.webp" alt="深夜 澪蓋著毯子睡著了" loading="lazy"></div><i class="frame"><b></b></i>
+  <p class="hush">晚安</p>
+  <div class="deal"><h2>明天早上 <span>她在你的電腦裡醒來</span></h2><p class="cost"><small>NT$</small>290</p><p>一次付清 <span>沒有月費</span></p><a class="btn huge" data-buy><img src="media/star_wave.webp" alt=""><i class="charm"></i>請她住進來</a><p class="tiny">會打開 Portaly 付款頁 <span>Windows 10／11 專用</span> <span>版本 1.0.0</span></p></div>
+</div></section>
+</main>
+<footer><b>棲月窗</b><p>角色與房間的底圖以 AI 生成 <span>再經過挑選、拆圖層與修整</span></p></footer>
+<a class="btn float" data-buy><i class="charm"></i>請她住進來<small>NT$290</small></a>
+<dialog id="tv"><video id="vid" controls playsinline></video><button class="btn soft shut" aria-label="關閉影片">關起來</button></dialog>
+<script src="app.js"></script></body></html>
